@@ -1,6 +1,7 @@
 /dts-v1/;
 /plugin/;
 
+#define ASTEROIDS_SKIP_L6F_L8F_OCP
 #include "../qcom/volcano-qrd.dtsi"
 #include "asteroids-common.dtsi"
 
